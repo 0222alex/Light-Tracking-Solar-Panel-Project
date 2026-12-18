@@ -1,2 +1,3 @@
 # Light-Tracking-Solar-Panel-Project
-Built an Arduino based solar-tracking system using LDRs, C++, a breadboard, jumping wires, and servo motors to orient a solar panel toward the highest source of energy.     
+• Designed and programmed an Arduino-based solar tracking system using LDR sensors and servo motors to maximize solar panel alignment with the strongest detected light source.
+• Implemented C++ control logic to process sensor readings and automate panel positioning.
